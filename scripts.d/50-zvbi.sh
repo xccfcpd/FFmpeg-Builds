@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/zapping-vbi/zvbi"
-SCRIPT_COMMIT="a6d4b371440e1e43952b8cb2fab0050f1249e23a"
+SCRIPT_COMMIT="a7a1db62b7729c9023fbcbae3cc00d1361748833"
 
 ffbuild_depends() {
     echo base
